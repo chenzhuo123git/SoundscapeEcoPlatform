@@ -1,0 +1,2071 @@
+{
+  "checkpoint_tensors": 344,
+  "coreml_blobs": 344,
+  "exact_fp16_matches": [
+    {
+      "coreml": "var_349_to_fp16",
+      "torch_keys": [
+        "model.convnext.embeddings.patch_embeddings.weight"
+      ]
+    },
+    {
+      "coreml": "var_348_to_fp16",
+      "torch_keys": [
+        "model.convnext.embeddings.patch_embeddings.bias"
+      ]
+    },
+    {
+      "coreml": "var_345_to_fp16",
+      "torch_keys": [
+        "model.convnext.embeddings.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_344_to_fp16",
+      "torch_keys": [
+        "model.convnext.embeddings.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_343_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.0.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_342_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.0.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_341_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.0.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_340_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.0.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_339_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.0.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_338_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.0.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_336_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.0.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_335_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.0.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_334_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.0.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_333_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.1.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_332_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.1.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_331_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.1.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_330_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.1.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_329_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.1.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_328_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.1.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_327_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.1.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_326_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.1.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_325_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.1.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_324_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.2.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_323_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.2.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_322_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.2.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_321_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.2.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_320_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.2.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_319_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.2.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_318_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.2.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_317_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.2.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_316_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.0.layers.2.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_315_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.downsampling_layer.0.weight"
+      ]
+    },
+    {
+      "coreml": "var_314_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.downsampling_layer.0.bias"
+      ]
+    },
+    {
+      "coreml": "var_313_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.downsampling_layer.1.weight"
+      ]
+    },
+    {
+      "coreml": "var_312_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.downsampling_layer.1.bias"
+      ]
+    },
+    {
+      "coreml": "var_311_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.0.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_310_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.0.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_309_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.0.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_308_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.0.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_307_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.0.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_306_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.0.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_305_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.0.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_304_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.0.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_303_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.0.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_302_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.1.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_301_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.1.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_300_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.1.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_299_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.1.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_298_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.1.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_297_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.1.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_296_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.1.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_295_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.1.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_294_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.1.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_293_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.2.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_292_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.2.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_291_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.2.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_290_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.2.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_289_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.2.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_288_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.2.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_287_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.2.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_286_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.2.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_285_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.1.layers.2.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_284_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.downsampling_layer.0.weight"
+      ]
+    },
+    {
+      "coreml": "var_283_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.downsampling_layer.0.bias"
+      ]
+    },
+    {
+      "coreml": "var_282_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.downsampling_layer.1.weight"
+      ]
+    },
+    {
+      "coreml": "var_281_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.downsampling_layer.1.bias"
+      ]
+    },
+    {
+      "coreml": "var_280_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.0.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_279_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.0.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_278_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.0.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_277_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.0.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_276_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.0.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_275_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.0.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_274_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.0.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_273_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.0.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_272_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.0.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_271_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.1.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_270_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.1.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_269_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.1.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_268_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.1.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_267_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.1.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_266_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.1.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_265_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.1.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_264_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.1.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_263_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.1.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_262_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.2.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_261_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.2.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_260_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.2.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_259_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.2.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_258_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.2.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_257_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.2.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_256_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.2.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_255_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.2.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_254_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.2.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_253_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.3.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_252_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.3.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_251_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.3.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_250_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.3.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_249_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.3.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_248_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.3.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_247_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.3.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_246_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.3.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_245_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.3.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_244_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.4.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_243_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.4.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_242_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.4.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_241_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.4.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_240_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.4.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_239_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.4.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_238_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.4.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_237_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.4.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_236_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.4.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_235_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.5.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_234_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.5.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_233_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.5.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_232_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.5.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_231_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.5.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_230_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.5.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_229_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.5.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_228_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.5.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_227_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.5.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_226_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.6.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_225_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.6.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_224_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.6.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_223_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.6.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_222_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.6.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_221_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.6.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_220_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.6.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_219_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.6.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_218_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.6.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_217_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.7.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_216_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.7.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_215_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.7.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_214_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.7.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_213_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.7.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_212_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.7.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_211_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.7.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_210_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.7.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_209_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.7.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_208_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.8.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_207_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.8.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_206_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.8.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_205_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.8.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_204_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.8.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_203_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.8.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_202_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.8.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_201_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.8.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_200_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.8.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_199_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.9.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_198_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.9.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_197_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.9.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_196_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.9.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_195_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.9.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_194_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.9.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_193_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.9.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_192_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.9.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_191_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.9.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_190_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.10.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_189_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.10.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_188_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.10.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_187_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.10.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_186_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.10.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_185_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.10.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_184_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.10.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_183_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.10.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_182_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.10.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_181_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.11.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_180_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.11.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_179_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.11.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_178_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.11.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_177_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.11.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_176_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.11.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_175_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.11.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_174_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.11.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_173_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.11.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_172_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.12.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_171_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.12.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_170_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.12.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_169_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.12.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_168_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.12.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_167_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.12.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_166_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.12.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_165_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.12.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_164_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.12.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_163_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.13.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_162_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.13.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_161_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.13.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_160_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.13.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_159_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.13.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_158_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.13.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_157_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.13.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_156_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.13.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_155_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.13.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_154_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.14.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_153_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.14.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_152_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.14.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_151_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.14.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_150_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.14.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_149_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.14.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_148_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.14.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_147_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.14.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_146_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.14.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_145_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.15.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_144_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.15.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_143_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.15.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_142_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.15.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_141_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.15.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_140_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.15.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_139_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.15.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_138_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.15.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_137_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.15.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_136_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.16.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_135_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.16.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_134_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.16.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_133_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.16.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_132_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.16.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_131_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.16.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_130_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.16.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_129_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.16.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_128_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.16.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_127_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.17.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_126_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.17.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_125_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.17.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_124_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.17.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_123_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.17.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_122_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.17.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_121_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.17.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_120_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.17.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_119_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.17.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_118_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.18.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_117_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.18.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_116_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.18.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_115_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.18.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_114_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.18.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_113_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.18.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_112_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.18.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_111_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.18.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_110_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.18.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_109_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.19.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_108_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.19.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_107_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.19.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_106_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.19.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_105_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.19.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_104_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.19.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_103_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.19.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_102_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.19.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_101_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.19.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_100_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.20.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_99_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.20.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_98_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.20.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_97_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.20.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_96_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.20.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_95_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.20.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_94_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.20.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_93_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.20.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_92_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.20.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_91_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.21.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_90_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.21.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_89_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.21.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_88_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.21.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_87_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.21.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_86_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.21.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_85_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.21.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_84_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.21.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_83_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.21.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_82_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.22.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_81_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.22.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_80_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.22.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_79_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.22.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_78_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.22.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_77_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.22.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_76_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.22.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_75_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.22.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_74_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.22.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_73_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.23.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_72_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.23.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_71_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.23.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_70_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.23.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_69_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.23.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_68_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.23.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_67_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.23.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_66_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.23.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_65_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.23.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_64_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.24.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_63_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.24.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_62_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.24.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_61_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.24.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_60_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.24.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_59_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.24.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_58_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.24.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_57_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.24.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_56_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.24.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_55_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.25.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_54_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.25.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_53_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.25.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_52_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.25.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_51_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.25.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_50_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.25.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_49_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.25.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_48_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.25.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_47_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.25.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_46_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.26.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_45_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.26.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_44_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.26.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_43_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.26.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_42_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.26.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_41_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.26.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_40_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.26.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_39_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.26.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_38_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.2.layers.26.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_37_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.downsampling_layer.0.weight"
+      ]
+    },
+    {
+      "coreml": "var_36_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.downsampling_layer.0.bias"
+      ]
+    },
+    {
+      "coreml": "var_35_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.downsampling_layer.1.weight"
+      ]
+    },
+    {
+      "coreml": "var_34_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.downsampling_layer.1.bias"
+      ]
+    },
+    {
+      "coreml": "var_33_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.0.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_32_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.0.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_31_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.0.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_30_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.0.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_29_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.0.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_28_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.0.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_27_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.0.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_26_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.0.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_25_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.0.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_24_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.1.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_23_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.1.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_22_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.1.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_21_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.1.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_20_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.1.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_19_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.1.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_18_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.1.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_17_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.1.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_16_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.1.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_15_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.2.dwconv.weight"
+      ]
+    },
+    {
+      "coreml": "var_14_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.2.dwconv.bias"
+      ]
+    },
+    {
+      "coreml": "var_13_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.2.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_12_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.2.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_11_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.2.pwconv1.weight"
+      ]
+    },
+    {
+      "coreml": "var_10_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.2.pwconv1.bias"
+      ]
+    },
+    {
+      "coreml": "var_9_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.2.pwconv2.weight"
+      ]
+    },
+    {
+      "coreml": "var_8_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.2.pwconv2.bias"
+      ]
+    },
+    {
+      "coreml": "var_7_to_fp16",
+      "torch_keys": [
+        "model.convnext.encoder.stages.3.layers.2.layer_scale_parameter"
+      ]
+    },
+    {
+      "coreml": "var_5_to_fp16",
+      "torch_keys": [
+        "model.convnext.layernorm.weight"
+      ]
+    },
+    {
+      "coreml": "var_4_to_fp16",
+      "torch_keys": [
+        "model.convnext.layernorm.bias"
+      ]
+    },
+    {
+      "coreml": "var_3_to_fp16",
+      "torch_keys": [
+        "model.classifier.weight"
+      ]
+    },
+    {
+      "coreml": "var_2_to_fp16",
+      "torch_keys": [
+        "model.classifier.bias"
+      ]
+    }
+  ],
+  "unmatched": []
+}

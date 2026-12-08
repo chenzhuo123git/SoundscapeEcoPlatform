@@ -1,0 +1,12 @@
+PASS iOS tail window included
+PASS exact 5s boundary
+PASS exact hop boundary
+PASS short audio gets padded window
+PASS FFT sine amplitude and sign
+PASS reflect padding boundaries
+PASS frequency selection rejects out-of-band tone
+PASS empty frequency selection is effectively silent
+PASS feature tensor shape 1x626x256
+PASS features finite across broadband signal
+PASS short silence padded and normalized
+PASS 11 checks; maxHeapMB=247

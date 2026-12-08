@@ -1,0 +1,100 @@
+INSTRUMENTATION_STATUS: stream=PASS stereo WAV decode: full duration 12.2s
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS 44.1k stereo to 32k mono linear resampling max error 1.525879014252496E-5
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS tail window matches iOS
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS short recording padded as one window
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS selection WAV duration and boundaries
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS time-only export preserves original PCM
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS frequency preview matches independent four-stage response: 0.4928985118150352, 0.177731528168004
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS M4A encode/decode produces playable selection
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS model candidates are not automatically collected
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS atomic archive reload and manual confirmation
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS confirmation withdrawal
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS damaged index protected from overwrite
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS region selection dialog opens
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS region choice changes without crash
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS consecutive selections accumulate without disabling drawing
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS both selections finish independent local inference
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS selection Top5 retained separately
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS free seek can leave active selection
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS theme and tab changes preserve recording and selections
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS same audio feature/probability artifacts exported
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS empty threshold result never falls back to previous candidates
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS five-tab navigation: 总览
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS five-tab navigation: 听鸟
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS five-tab navigation: 站点
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS five-tab navigation: 数据
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS five-tab navigation: 图鉴
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS real microphone starts after model preparation
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS continuous microphone captures a full 15 seconds
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS microphone stop archives complete recording
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS continuous microphone produced local inference windows
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS saved microphone WAV retains full duration
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: stream=PASS saved microphone recording plays on device
+
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: checks=["stereo WAV decode: full duration 12.2s","44.1k stereo to 32k mono linear resampling max error 1.525879014252496E-5","tail window matches iOS","short recording padded as one window","selection WAV duration and boundaries","time-only export preserves original PCM","frequency preview matches independent four-stage response: 0.4928985118150352, 0.177731528168004","M4A encode\/decode produces playable selection","model candidates are not automatically collected","atomic archive reload and manual confirmation","confirmation withdrawal","damaged index protected from overwrite","region selection dialog opens","region choice changes without crash","consecutive selections accumulate without disabling drawing","both selections finish independent local inference","selection Top5 retained separately","free seek can leave active selection","theme and tab changes preserve recording and selections","same audio feature\/probability artifacts exported","empty threshold result never falls back to previous candidates","five-tab navigation: 总览","five-tab navigation: 听鸟","five-tab navigation: 站点","five-tab navigation: 数据","five-tab navigation: 图鉴","real microphone starts after model preparation","continuous microphone captures a full 15 seconds","microphone stop archives complete recording","continuous microphone produced local inference windows","saved microphone WAV retains full duration","saved microphone recording plays on device"]
+INSTRUMENTATION_RESULT: stream=PASS 32 checks
+
+INSTRUMENTATION_CODE: -1

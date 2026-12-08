@@ -1,0 +1,12 @@
+{
+  "reference": "Independent NumPy implementation of Swift feature contract; not an executed Core ML comparison",
+  "shape": [
+    626,
+    256
+  ],
+  "max_abs": 0.00020956993103027344,
+  "mean_abs": 2.30247405852424e-06,
+  "p99_abs": 3.3683376386761665e-05,
+  "acceptance_max_abs": 0.005,
+  "passed": true
+}

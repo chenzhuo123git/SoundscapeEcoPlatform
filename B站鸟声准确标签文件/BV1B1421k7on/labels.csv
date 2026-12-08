@@ -1,0 +1,4 @@
+﻿index,video_label,audio_start,audio_end,duration,audio_file,label_basis,quality_note,taxonomy_status
+1,新疆歌鸲,0.200,22.567,22.367,audio_segments/001_新疆歌鸲.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+2,乌鸫,22.967,42.067,19.100,audio_segments/002_乌鸫.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+3,戴胜,42.467,61.519,19.052,audio_segments/003_戴胜.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified

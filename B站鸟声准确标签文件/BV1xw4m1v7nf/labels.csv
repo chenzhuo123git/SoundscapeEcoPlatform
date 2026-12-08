@@ -1,0 +1,5 @@
+﻿index,video_label,audio_start,audio_end,duration,audio_file,label_basis,quality_note,taxonomy_status
+1,黄喉蜂虎,0.200,14.833,14.633,audio_segments/001_黄喉蜂虎.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+2,黍鹀,15.233,37.833,22.600,audio_segments/002_黍鹀.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+3,丘鹬,38.233,54.667,16.434,audio_segments/003_丘鹬.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+4,长脚秧鸡,55.067,84.344,29.277,audio_segments/004_长脚秧鸡.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified

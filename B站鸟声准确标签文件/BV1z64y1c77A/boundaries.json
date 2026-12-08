@@ -1,0 +1,745 @@
+{
+  "source": "https://www.bilibili.com/video/BV1z64y1c77A/",
+  "method": "Manual label transcription; 30-fps dark-ink comparison of lower-left name-pill",
+  "edge_margin_seconds": 0.2,
+  "parts": {
+    "P01": [
+      {
+        "label": "中华鹧鸪",
+        "coarse": 8.5,
+        "edge": 8.4,
+        "ink_change_pixels": 9187
+      },
+      {
+        "label": "灰胸竹鸡",
+        "coarse": 15,
+        "edge": 14.833,
+        "ink_change_pixels": 1661
+      },
+      {
+        "label": "雉鸡",
+        "coarse": 31,
+        "edge": 30.8,
+        "ink_change_pixels": 1446
+      },
+      {
+        "label": "小䴙䴘",
+        "coarse": 37.5,
+        "edge": 37.433,
+        "ink_change_pixels": 1556
+      },
+      {
+        "label": "夜鹭",
+        "coarse": 45.5,
+        "edge": 45.367,
+        "ink_change_pixels": 1595
+      },
+      {
+        "label": "普通翠鸟",
+        "coarse": 52.5,
+        "edge": 52.7,
+        "ink_change_pixels": 1234
+      },
+      {
+        "label": "黑冠鹃隼",
+        "coarse": 61.5,
+        "edge": 61.433,
+        "ink_change_pixels": 1379
+      },
+      {
+        "label": "蛇雕",
+        "coarse": 79,
+        "edge": 79.067,
+        "ink_change_pixels": 1462
+      },
+      {
+        "label": "黑鸢",
+        "coarse": 90.5,
+        "edge": 90.567,
+        "ink_change_pixels": 897
+      },
+      {
+        "label": "白胸苦恶鸟",
+        "coarse": 109,
+        "edge": 109.2,
+        "ink_change_pixels": 2051
+      },
+      {
+        "label": "黑水鸡",
+        "coarse": 131,
+        "edge": 130.867,
+        "ink_change_pixels": 1930
+      },
+      {
+        "label": "骨顶鸡",
+        "coarse": 147,
+        "edge": 146.767,
+        "ink_change_pixels": 1290
+      },
+      {
+        "label": "金眶鸻",
+        "coarse": 159,
+        "edge": 159.0,
+        "ink_change_pixels": 1330
+      },
+      {
+        "label": "灰头麦鸡",
+        "coarse": 187,
+        "edge": 187.0,
+        "ink_change_pixels": 1900
+      },
+      {
+        "label": "彩鹬",
+        "coarse": 198.5,
+        "edge": 198.3,
+        "ink_change_pixels": 1525
+      },
+      {
+        "label": "扇尾沙锥",
+        "coarse": 222,
+        "edge": 221.767,
+        "ink_change_pixels": 1573
+      },
+      {
+        "label": "红嘴鸥",
+        "coarse": 232.5,
+        "edge": 232.733,
+        "ink_change_pixels": 1762
+      },
+      {
+        "label": "山斑鸠",
+        "coarse": 246,
+        "edge": 245.767,
+        "ink_change_pixels": 1309
+      },
+      {
+        "label": "珠颈斑鸠",
+        "coarse": 260,
+        "edge": 259.867,
+        "ink_change_pixels": 1686
+      },
+      {
+        "label": "小鸦鹃",
+        "coarse": 278.5,
+        "edge": 278.567,
+        "ink_change_pixels": 1762
+      },
+      {
+        "label": "褐翅鸦鹃",
+        "coarse": 291.5,
+        "edge": 291.7,
+        "ink_change_pixels": 2168
+      },
+      {
+        "label": "噪鹃",
+        "coarse": 303,
+        "edge": 303.167,
+        "ink_change_pixels": 1658
+      },
+      {
+        "label": "八声杜鹃",
+        "coarse": 342.5,
+        "edge": 342.667,
+        "ink_change_pixels": 1335
+      },
+      {
+        "label": "鹰鹃",
+        "coarse": 349.5,
+        "edge": 349.3,
+        "ink_change_pixels": 1135
+      },
+      {
+        "label": "大杜鹃",
+        "coarse": 363,
+        "edge": 363.1,
+        "ink_change_pixels": 1434
+      },
+      {
+        "label": "四声杜鹃",
+        "coarse": 392,
+        "edge": 391.867,
+        "ink_change_pixels": 1579
+      },
+      {
+        "label": "中杜鹃",
+        "coarse": 409.5,
+        "edge": 409.3,
+        "ink_change_pixels": 1546
+      },
+      {
+        "label": "领角鸮",
+        "coarse": 431,
+        "edge": 430.933,
+        "ink_change_pixels": 1217
+      },
+      {
+        "label": "斑头鸺鹠",
+        "coarse": 437,
+        "edge": 436.833,
+        "ink_change_pixels": 2083
+      },
+      {
+        "label": "纵纹腹小鸮",
+        "coarse": 444,
+        "edge": 444.033,
+        "ink_change_pixels": 2725
+      },
+      {
+        "label": "长耳鸮",
+        "coarse": 471,
+        "edge": 470.9,
+        "ink_change_pixels": 2081
+      },
+      {
+        "label": "普通夜鹰",
+        "coarse": 482,
+        "edge": 481.767,
+        "ink_change_pixels": 1726
+      },
+      {
+        "label": "小白腰雨燕",
+        "coarse": 501.5,
+        "edge": 501.333,
+        "ink_change_pixels": 2282
+      },
+      {
+        "label": "戴胜",
+        "coarse": 523,
+        "edge": 523.0,
+        "ink_change_pixels": 1929
+      },
+      {
+        "label": "蚁鴷",
+        "coarse": 534,
+        "edge": 534.233,
+        "ink_change_pixels": 1002
+      },
+      {
+        "label": "大斑啄木鸟",
+        "coarse": 552,
+        "edge": 551.867,
+        "ink_change_pixels": 1929
+      },
+      {
+        "label": "灰头绿啄木鸟",
+        "coarse": 562.5,
+        "edge": 562.567,
+        "ink_change_pixels": 2363
+      },
+      {
+        "label": "红隼",
+        "coarse": 568,
+        "edge": 568.233,
+        "ink_change_pixels": 1581
+      },
+      {
+        "label": "游隼",
+        "coarse": 581.5,
+        "edge": 581.467,
+        "ink_change_pixels": 382
+      }
+    ],
+    "P02": [
+      {
+        "label": "黑枕黄鹂",
+        "coarse": 3,
+        "edge": 3.033,
+        "ink_change_pixels": 9038
+      },
+      {
+        "label": "赤红山椒鸟",
+        "coarse": 20,
+        "edge": 20.133,
+        "ink_change_pixels": 2253
+      },
+      {
+        "label": "红尾伯劳",
+        "coarse": 31.5,
+        "edge": 31.633,
+        "ink_change_pixels": 2191
+      },
+      {
+        "label": "棕背伯劳",
+        "coarse": 44,
+        "edge": 44.167,
+        "ink_change_pixels": 1295
+      },
+      {
+        "label": "黑卷尾",
+        "coarse": 65,
+        "edge": 64.8,
+        "ink_change_pixels": 1868
+      },
+      {
+        "label": "发冠卷尾",
+        "coarse": 78.5,
+        "edge": 78.267,
+        "ink_change_pixels": 2132
+      },
+      {
+        "label": "寿带",
+        "coarse": 106,
+        "edge": 105.8,
+        "ink_change_pixels": 1396
+      },
+      {
+        "label": "松鸦",
+        "coarse": 131,
+        "edge": 131.133,
+        "ink_change_pixels": 894
+      },
+      {
+        "label": "灰喜鹊",
+        "coarse": 150,
+        "edge": 150.2,
+        "ink_change_pixels": 1274
+      },
+      {
+        "label": "红嘴蓝鹊",
+        "coarse": 167.5,
+        "edge": 167.633,
+        "ink_change_pixels": 1980
+      },
+      {
+        "label": "喜鹊",
+        "coarse": 196,
+        "edge": 195.9,
+        "ink_change_pixels": 1532
+      },
+      {
+        "label": "小嘴乌鸦",
+        "coarse": 205.5,
+        "edge": 205.267,
+        "ink_change_pixels": 1345
+      },
+      {
+        "label": "大嘴乌鸦",
+        "coarse": 218,
+        "edge": 218.0,
+        "ink_change_pixels": 300
+      },
+      {
+        "label": "煤山雀",
+        "coarse": 225.5,
+        "edge": 225.7,
+        "ink_change_pixels": 1809
+      },
+      {
+        "label": "灰蓝山雀",
+        "coarse": 239.5,
+        "edge": 239.567,
+        "ink_change_pixels": 1622
+      },
+      {
+        "label": "远东山雀",
+        "coarse": 253.5,
+        "edge": 253.433,
+        "ink_change_pixels": 697
+      },
+      {
+        "label": "小云雀",
+        "coarse": 267,
+        "edge": 266.933,
+        "ink_change_pixels": 1507
+      },
+      {
+        "label": "领雀嘴鹎",
+        "coarse": 279,
+        "edge": 279.033,
+        "ink_change_pixels": 1813
+      },
+      {
+        "label": "红耳鹎",
+        "coarse": 293.5,
+        "edge": 293.533,
+        "ink_change_pixels": 1748
+      },
+      {
+        "label": "黄臀鹎",
+        "coarse": 306.5,
+        "edge": 306.367,
+        "ink_change_pixels": 1149
+      },
+      {
+        "label": "白头鹎",
+        "coarse": 322,
+        "edge": 322.033,
+        "ink_change_pixels": 1290
+      },
+      {
+        "label": "家燕",
+        "coarse": 337.5,
+        "edge": 337.367,
+        "ink_change_pixels": 1449
+      },
+      {
+        "label": "金腰燕",
+        "coarse": 353.5,
+        "edge": 353.5,
+        "ink_change_pixels": 1489
+      },
+      {
+        "label": "红头长尾山雀",
+        "coarse": 367.5,
+        "edge": 367.733,
+        "ink_change_pixels": 2130
+      },
+      {
+        "label": "银喉长尾山雀",
+        "coarse": 378,
+        "edge": 378.1,
+        "ink_change_pixels": 712
+      },
+      {
+        "label": "棕脸鹟莺",
+        "coarse": 397,
+        "edge": 396.767,
+        "ink_change_pixels": 2185
+      },
+      {
+        "label": "褐柳莺",
+        "coarse": 407.5,
+        "edge": 407.333,
+        "ink_change_pixels": 1847
+      },
+      {
+        "label": "黄腰柳莺",
+        "coarse": 419.5,
+        "edge": 419.667,
+        "ink_change_pixels": 1764
+      },
+      {
+        "label": "巨嘴柳莺",
+        "coarse": 433.5,
+        "edge": 433.6,
+        "ink_change_pixels": 700
+      },
+      {
+        "label": "黄眉柳莺",
+        "coarse": 449,
+        "edge": 449.033,
+        "ink_change_pixels": 1032
+      },
+      {
+        "label": "极北柳莺",
+        "coarse": 463.5,
+        "edge": 463.7,
+        "ink_change_pixels": 1039
+      },
+      {
+        "label": "东方大苇莺",
+        "coarse": 480.5,
+        "edge": 480.267,
+        "ink_change_pixels": 1980
+      },
+      {
+        "label": "纯色山鹪莺",
+        "coarse": 495.5,
+        "edge": 495.7,
+        "ink_change_pixels": 1638
+      },
+      {
+        "label": "棕颈钩嘴鹛",
+        "coarse": 509,
+        "edge": 508.767,
+        "ink_change_pixels": 2131
+      },
+      {
+        "label": "红头穗鹛",
+        "coarse": 518,
+        "edge": 518.0,
+        "ink_change_pixels": 2433
+      },
+      {
+        "label": "灰眶雀鹛",
+        "coarse": 533,
+        "edge": 532.967,
+        "ink_change_pixels": 1739
+      },
+      {
+        "label": "红嘴相思鸟",
+        "coarse": 540,
+        "edge": 540.2,
+        "ink_change_pixels": 2386
+      },
+      {
+        "label": "白颊噪鹛",
+        "coarse": 553,
+        "edge": 552.8,
+        "ink_change_pixels": 2468
+      },
+      {
+        "label": "黑脸噪鹛",
+        "coarse": 562,
+        "edge": 561.867,
+        "ink_change_pixels": 875
+      },
+      {
+        "label": "画眉",
+        "coarse": 575.5,
+        "edge": 575.6,
+        "ink_change_pixels": 1648
+      }
+    ],
+    "P03": [
+      {
+        "label": "强脚树莺",
+        "coarse": 3,
+        "edge": 3.033,
+        "ink_change_pixels": 9139
+      },
+      {
+        "label": "棕头鸦雀",
+        "coarse": 17.5,
+        "edge": 17.733,
+        "ink_change_pixels": 1432
+      },
+      {
+        "label": "暗绿绣眼鸟",
+        "coarse": 30.5,
+        "edge": 30.733,
+        "ink_change_pixels": 2260
+      },
+      {
+        "label": "戴菊",
+        "coarse": 42.5,
+        "edge": 42.7,
+        "ink_change_pixels": 2006
+      },
+      {
+        "label": "鹪鹩",
+        "coarse": 55,
+        "edge": 55.133,
+        "ink_change_pixels": 1017
+      },
+      {
+        "label": "普通䴓",
+        "coarse": 74,
+        "edge": 73.8,
+        "ink_change_pixels": 1479
+      },
+      {
+        "label": "八哥",
+        "coarse": 86.5,
+        "edge": 86.667,
+        "ink_change_pixels": 1256
+      },
+      {
+        "label": "黑领椋鸟",
+        "coarse": 100.5,
+        "edge": 100.7,
+        "ink_change_pixels": 1418
+      },
+      {
+        "label": "丝光椋鸟",
+        "coarse": 116.5,
+        "edge": 116.733,
+        "ink_change_pixels": 833
+      },
+      {
+        "label": "乌灰鸫",
+        "coarse": 131.5,
+        "edge": 131.333,
+        "ink_change_pixels": 1923
+      },
+      {
+        "label": "乌鸫",
+        "coarse": 143.5,
+        "edge": 143.3,
+        "ink_change_pixels": 1344
+      },
+      {
+        "label": "蓝喉歌鸲",
+        "coarse": 155,
+        "edge": 155.133,
+        "ink_change_pixels": 1617
+      },
+      {
+        "label": "红喉歌鸲",
+        "coarse": 181,
+        "edge": 181.1,
+        "ink_change_pixels": 861
+      },
+      {
+        "label": "蓝歌鸲",
+        "coarse": 194.5,
+        "edge": 194.667,
+        "ink_change_pixels": 1946
+      },
+      {
+        "label": "鹊鸲",
+        "coarse": 208,
+        "edge": 208.033,
+        "ink_change_pixels": 1504
+      },
+      {
+        "label": "红胁蓝尾鸲",
+        "coarse": 226.5,
+        "edge": 226.733,
+        "ink_change_pixels": 2166
+      },
+      {
+        "label": "北红尾鸲",
+        "coarse": 245.5,
+        "edge": 245.7,
+        "ink_change_pixels": 2512
+      },
+      {
+        "label": "红尾水鸲",
+        "coarse": 264.5,
+        "edge": 264.5,
+        "ink_change_pixels": 1232
+      },
+      {
+        "label": "白冠燕尾",
+        "coarse": 281.5,
+        "edge": 281.633,
+        "ink_change_pixels": 1560
+      },
+      {
+        "label": "黑喉石䳭",
+        "coarse": 303,
+        "edge": 302.833,
+        "ink_change_pixels": 1883
+      },
+      {
+        "label": "蓝矶鸫",
+        "coarse": 318,
+        "edge": 317.8,
+        "ink_change_pixels": 2180
+      },
+      {
+        "label": "白眉姬鹟",
+        "coarse": 339,
+        "edge": 339.033,
+        "ink_change_pixels": 1808
+      },
+      {
+        "label": "红喉姬鹟",
+        "coarse": 356,
+        "edge": 356.033,
+        "ink_change_pixels": 1811
+      },
+      {
+        "label": "橙腹叶鹎",
+        "coarse": 377,
+        "edge": 377.567,
+        "ink_change_pixels": 1884
+      },
+      {
+        "label": "红胸啄花鸟",
+        "coarse": 392.5,
+        "edge": 392.333,
+        "ink_change_pixels": 2537
+      },
+      {
+        "label": "叉尾太阳鸟",
+        "coarse": 406.5,
+        "edge": 406.533,
+        "ink_change_pixels": 2073
+      },
+      {
+        "label": "山麻雀",
+        "coarse": 420,
+        "edge": 419.967,
+        "ink_change_pixels": 1796
+      },
+      {
+        "label": "麻雀",
+        "coarse": 434.5,
+        "edge": 434.3,
+        "ink_change_pixels": 1245
+      },
+      {
+        "label": "白腰文鸟",
+        "coarse": 448.5,
+        "edge": 448.467,
+        "ink_change_pixels": 1374
+      },
+      {
+        "label": "斑文鸟",
+        "coarse": 459,
+        "edge": 459.167,
+        "ink_change_pixels": 1796
+      },
+      {
+        "label": "白鹡鸰",
+        "coarse": 473,
+        "edge": 473.033,
+        "ink_change_pixels": 1400
+      },
+      {
+        "label": "黄头鹡鸰",
+        "coarse": 489.5,
+        "edge": 489.333,
+        "ink_change_pixels": 1861
+      },
+      {
+        "label": "灰鹡鸰",
+        "coarse": 505.5,
+        "edge": 505.667,
+        "ink_change_pixels": 1800
+      },
+      {
+        "label": "理氏鹨",
+        "coarse": 522.5,
+        "edge": 522.6,
+        "ink_change_pixels": 1213
+      },
+      {
+        "label": "树鹨",
+        "coarse": 534.5,
+        "edge": 534.633,
+        "ink_change_pixels": 1356
+      },
+      {
+        "label": "黑头蜡嘴雀",
+        "coarse": 547,
+        "edge": 546.967,
+        "ink_change_pixels": 1836
+      },
+      {
+        "label": "黑尾蜡嘴雀",
+        "coarse": 558.5,
+        "edge": 558.3,
+        "ink_change_pixels": 363
+      },
+      {
+        "label": "普通朱雀",
+        "coarse": 573.5,
+        "edge": 573.667,
+        "ink_change_pixels": 2400
+      },
+      {
+        "label": "金翅雀",
+        "coarse": 584.5,
+        "edge": 584.733,
+        "ink_change_pixels": 1779
+      },
+      {
+        "label": "黄雀",
+        "coarse": 601.5,
+        "edge": 601.267,
+        "ink_change_pixels": 1356
+      },
+      {
+        "label": "三道眉草鹀",
+        "coarse": 623.5,
+        "edge": 623.3,
+        "ink_change_pixels": 1955
+      },
+      {
+        "label": "小鹀",
+        "coarse": 639,
+        "edge": 639.1,
+        "ink_change_pixels": 1873
+      },
+      {
+        "label": "灰头鹀",
+        "coarse": 653,
+        "edge": 653.233,
+        "ink_change_pixels": 1409
+      }
+    ]
+  }
+}

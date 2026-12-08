@@ -1,0 +1,11 @@
+﻿index,video_overlay_label,detected_shot_start,detected_shot_end,audio_start,audio_end,duration,audio_file,label_basis,taxonomy_status
+1,珠颈斑鸠,0.0000,19.7198,0.0800,19.4698,19.3898,audio_segments/01_珠颈斑鸠.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified
+2,噪鹃,19.7198,40.4405,19.9698,40.1905,20.2207,audio_segments/02_噪鹃.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified
+3,绣眼鸟,40.4405,84.1174,40.6905,83.8674,43.1769,audio_segments/03_绣眼鸟.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified
+4,白头鹎,84.1174,101.0340,84.3674,100.7840,16.4166,audio_segments/04_白头鹎.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified
+5,红耳鹎,101.0340,117.4840,101.2840,117.2340,15.9500,audio_segments/05_红耳鹎.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified
+6,白鹡鸰,117.4840,135.4350,117.7340,135.1850,17.4510,audio_segments/06_白鹡鸰.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified
+7,黄腹山鹪莺,135.4350,147.1470,135.6850,146.8970,11.2120,audio_segments/07_黄腹山鹪莺.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified
+8,缝叶莺,147.1470,166.0660,147.3970,165.8160,18.4190,audio_segments/08_缝叶莺.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified
+9,四喜鸟,166.0660,172.3060,166.3160,172.0560,5.7400,audio_segments/09_四喜鸟.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified
+10,画眉鸟,172.3060,184.1920,172.5560,184.1120,11.5560,audio_segments/10_画眉鸟.flac,numbered on-screen label paired with this audio shot,video label transcribed; scientific-name mapping not yet independently verified

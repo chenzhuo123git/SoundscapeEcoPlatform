@@ -1,0 +1,36 @@
+# 压缩包
+*.zip
+
+# 模型权重（超过 GitHub 单文件 100MB 上限）
+*.onnx
+*.mlmodelc/
+**/weights/weight.bin
+
+# B 站音频与截图（仅保留 CSV/TSV/脚本等元数据）
+B站鸟声准确标签文件/**/*.flac
+B站鸟声准确标签文件/**/*.jpg
+B站鸟声准确标签文件/**/*.png
+
+# 构建产物与缓存
+build/
+.gradle/
+.idea/
+*.iml
+*.apk
+local.properties
+DerivedData/
+*.xcuserstate
+Pods/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# 个人与申报/答辩材料（不公开上传）
+队伍信息/
+预立项-申报书与综述/
+预立项-答辩/
+智科模版-绿.pptx
+
+# 工具与本机配置
+.claude/

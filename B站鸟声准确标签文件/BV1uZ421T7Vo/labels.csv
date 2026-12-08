@@ -1,0 +1,5 @@
+﻿index,video_label,audio_start,audio_end,duration,audio_file,label_basis,quality_note,taxonomy_status
+1,红喉姬鹟,0.200,16.467,16.267,audio_segments/001_红喉姬鹟.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+2,普通朱雀,16.867,26.533,9.666,audio_segments/002_普通朱雀.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+3,绿篱莺,26.933,42.567,15.634,audio_segments/003_绿篱莺.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+4,长耳鸮,42.967,77.959,34.992,audio_segments/004_长耳鸮.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified

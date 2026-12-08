@@ -1,0 +1,19 @@
+{
+  "version": "1.1.1-ios-icon",
+  "version_code": 3,
+  "apk_sha256": "f3fcfdf19e4bbc3972766eaf09f7dce2ba7043d4ac7ce02b1159c5ae873d81b9",
+  "bytes": 503599508,
+  "icon_source": "E:\\鸟声App安卓开发交接_20260907\\iOS工程\\SoundscapeEcoPlatform\\Assets.xcassets\\AppIcon.appiconset\\Icon-1024.png",
+  "icon_sha256": "b974bdb670b11dd0e0856e344957e0ae9aa72f078766adb62a5df70267eb5341",
+  "source_image_unchanged": true,
+  "changes": [
+    "Adaptive launcher icon from original iOS PNG",
+    "Android 8–11 branded launch background",
+    "Android 12+ branded splash icon",
+    "Switch to existing AppTheme before activity creation"
+  ],
+  "build": "Gradle assembleDebug successful, 768 MB heap, one worker, no emulator",
+  "signature": "verified",
+  "device_status": "Installed on vivo V2156A Android 11; versionCode 3 confirmed; launch status ok; iOS icon visually confirmed in system application details",
+  "regression_note": "Previous functionality version passed 32 checks. Icon update checked by full resource build, signature validation, unchanged source PNG hash, installed version, successful launch and actual system icon screenshot."
+}

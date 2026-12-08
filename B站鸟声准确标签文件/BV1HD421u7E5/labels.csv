@@ -1,0 +1,5 @@
+﻿index,video_label,audio_start,audio_end,duration,audio_file,label_basis,quality_note,taxonomy_status
+1,噪鹃,0.350,26.133,25.783,audio_segments/001_噪鹃.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+2,杜鹃,26.533,55.500,28.967,audio_segments/002_杜鹃.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+3,画眉鸟,55.900,77.700,21.800,audio_segments/003_画眉鸟.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+4,红尾水鸲,78.100,99.344,21.244,audio_segments/004_红尾水鸲.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified

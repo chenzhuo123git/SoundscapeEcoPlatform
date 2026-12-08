@@ -1,0 +1,198 @@
+{
+  "pilot": true,
+  "count": 24,
+  "assets": [
+    {
+      "code": "reccra1",
+      "name": "丹顶鹤",
+      "source": "12_丹顶鹤_Red_crowned_Crane.png",
+      "sourceSHA256": "269bceb794b77ce482a2803adfca67c3069dc5776165bf10e14432f66d5e8bf1",
+      "qa": "passed",
+      "asset": "reccra1.jpg"
+    },
+    {
+      "code": "grswoo",
+      "name": "大斑啄木鸟",
+      "source": "08_大斑啄木鸟_Great_Spotted_Woodpecker.png",
+      "sourceSHA256": "4572439c597b871adaf704bf1697f1e9668006513631f8919f672be8a658d062",
+      "qa": "passed",
+      "asset": "grswoo.jpg"
+    },
+    {
+      "code": "barswa",
+      "name": "家燕",
+      "source": "05_家燕_Barn_Swallow.png",
+      "sourceSHA256": "0f5df5e4fa0921caa83f560c6d82f2db995a3d015948005dafc871bc3926bbac",
+      "qa": "passed",
+      "asset": "barswa.jpg"
+    },
+    {
+      "code": "litegr",
+      "name": "小白鹭",
+      "source": "10_白鹭_Little_Egret.png",
+      "sourceSHA256": "f1cfcc5f9fb0774c240dc24d9a46eca38000470035a05b9546bef391fb91829e",
+      "qa": "passed",
+      "asset": "litegr.jpg"
+    },
+    {
+      "code": "hoopoe",
+      "name": "戴胜",
+      "source": "04_戴胜_Common_Hoopoe.png",
+      "sourceSHA256": "f0a1ea54c9d1b51cfda8d05ced7222850508386585c7e98d9a4c86f3f4a65417",
+      "qa": "passed",
+      "asset": "hoopoe.jpg"
+    },
+    {
+      "code": "spbpel1",
+      "name": "斑嘴鹈鹕",
+      "source": "20_斑嘴鹈鹕_Spot_billed_Pelican.png",
+      "sourceSHA256": "ebda48c1f2cc18e450f1e6474f6187645ae594e20bb2cecd7b85ac6043bb9572",
+      "qa": "passed",
+      "asset": "spbpel1.jpg"
+    },
+    {
+      "code": "creibi1",
+      "name": "朱鹭",
+      "source": "13_朱鹮_Crested_Ibis.png",
+      "sourceSHA256": "7f72dcc7c0e43582a1a896bf18a850cdf19b9ecdc4fbb4d6994a27a01cc7c157",
+      "qa": "passed",
+      "asset": "creibi1.jpg"
+    },
+    {
+      "code": "perfal",
+      "name": "游隼",
+      "source": "15_游隼_Peregrine_Falcon.png",
+      "sourceSHA256": "d1b3461705c21dd99ba76c595038817ce1994d2bcdb9760a0583248bec4b9f94",
+      "qa": "passed",
+      "asset": "perfal.jpg"
+    },
+    {
+      "code": "livbul1",
+      "name": "白头翁",
+      "source": "03_白头鹎_Light_vented_Bulbul.png",
+      "sourceSHA256": "7eda607bc28c23d51144af9c5c1763db0c25217f690087604936647a90156e2c",
+      "qa": "passed",
+      "asset": "livbul1.jpg"
+    },
+    {
+      "code": "rbbmag",
+      "name": "红嘴蓝鹊",
+      "source": "06_红嘴蓝鹊_Red_billed_Blue_Magpie.png",
+      "sourceSHA256": "ff7c4db27443acc5fc4084c1eccda2f339e990d9f19e8c767f2817ac8bfd4b57",
+      "qa": "passed",
+      "asset": "rbbmag.jpg"
+    },
+    {
+      "code": "golphe",
+      "name": "红腹锦鸡",
+      "source": "14_红腹锦鸡_雄鸟_Golden_Pheasant.png",
+      "sourceSHA256": "0ffc5cb8873db062f37b849471df8606239a3f69a3705ae171a7607416114db8",
+      "qa": "passed",
+      "asset": "golphe.jpg"
+    },
+    {
+      "code": "comkin1",
+      "name": "翠鸟",
+      "source": "02_普通翠鸟_Common_Kingfisher.png",
+      "sourceSHA256": "290147c7d5a48b0b850696441cf35f91d421a11dc9152ec4f650ed4f724846e0",
+      "qa": "passed",
+      "asset": "comkin1.jpg"
+    },
+    {
+      "code": "eueowl1",
+      "name": "雕鸮",
+      "source": "16_雕鸮_Eurasian_Eagle_Owl.png",
+      "sourceSHA256": "b7a45a4e08631f763e50476c08cd36b33f63625a64fa697a03e6bbd1ac5b2ba5",
+      "qa": "passed",
+      "asset": "eueowl1.jpg"
+    },
+    {
+      "code": "bkwsti",
+      "name": "高跷鸻",
+      "source": "19_黑翅长脚鹬_Black_winged_Stilt.png",
+      "sourceSHA256": "5acccd03b9ae4c471e8d8136ce061b39d4637f058ee6dfc1c664bd844298dd22",
+      "qa": "passed",
+      "asset": "bkwsti.jpg"
+    },
+    {
+      "code": "grecor",
+      "name": "鸬鹚",
+      "source": "18_普通鸬鹚_Great_Cormorant.png",
+      "sourceSHA256": "8af575574e122be5d45ef767b50258667ef724d8813e899136234097ab6bf69d",
+      "qa": "passed",
+      "asset": "grecor.jpg"
+    },
+    {
+      "code": "manduc",
+      "name": "鸳鸯",
+      "source": "09_鸳鸯_雄鸟_Mandarin_Duck.png",
+      "sourceSHA256": "9f8216820ecdf7a5a129fd51582c19ab15458ffc152a46e73c5ea33b9ada7b93",
+      "qa": "passed",
+      "asset": "manduc.jpg"
+    },
+    {
+      "code": "eutspa",
+      "name": "麻雀",
+      "source": "01_麻雀_Eurasian_Tree_Sparrow.png",
+      "sourceSHA256": "ef146af9d79fd5ccaa3e05c8b201263275224f366a7c1a258c47c603eb50de5a",
+      "qa": "passed",
+      "asset": "eutspa.jpg"
+    },
+    {
+      "code": "whoswa",
+      "name": "黄嘴天鹅",
+      "source": "17_大天鹅_Whooper_Swan.png",
+      "sourceSHA256": "4340d8eb35ee8192f002789a538a3a4596c05393bb4b7ebcd2cacab58b2147f4",
+      "qa": "passed",
+      "asset": "whoswa.jpg"
+    },
+    {
+      "code": "blnori1",
+      "name": "黑枕黄鹂",
+      "source": "07_黑枕黄鹂_Black_naped_Oriole.png",
+      "sourceSHA256": "fef0059598f687d206dc280ae6f0036050977ca029a3e1492b0b866a7fd252b8",
+      "qa": "passed",
+      "asset": "blnori1.jpg"
+    },
+    {
+      "code": "blfspo1",
+      "name": "黑面琵鹭",
+      "source": "11_黑脸琵鹭_Black_faced_Spoonbill.png",
+      "sourceSHA256": "189d532dc55368e12dd1293efa7e7fe8d5ea78068459a77d0bc4f9ccfea80aeb",
+      "qa": "passed",
+      "asset": "blfspo1.jpg"
+    },
+    {
+      "code": "sander",
+      "name": "三趾滨鹬",
+      "source": "0005_sander_三趾滨鹬_Sanderling_v02.png",
+      "sourceSHA256": "2f2507f06cb92ef0cc4342d9bc68ee062104ccbf065506f416b62f996de3bf0d",
+      "qa": "passed",
+      "asset": "sander.jpg"
+    },
+    {
+      "code": "bklkit",
+      "name": "三趾鸥",
+      "source": "0007_bklkit_三趾鸥_Black-legged_Kittiwake.png",
+      "sourceSHA256": "7e246f20bd27cea408888aed7b132f31a735884d16af6c540f682442059c5fd5",
+      "qa": "passed",
+      "asset": "bklkit.jpg"
+    },
+    {
+      "code": "bncrai1",
+      "name": "东亚秧鸡",
+      "source": "0014_bncrai1_东亚秧鸡_Brown-cheeked_Rail.png",
+      "sourceSHA256": "b8409c1aaf03af965e5ddd3eb03d39e18c48ef7a3dd2e82c403d646cf0567ec0",
+      "qa": "passed",
+      "asset": "bncrai1.jpg"
+    },
+    {
+      "code": "orrwar1",
+      "name": "东方大苇莺",
+      "source": "0018_orrwar1_东方大苇莺_Oriental_Reed_Warbler.png",
+      "sourceSHA256": "f4af741c2464a9c51c26e3731199e87e09be0f7377a4adfb37bf4b6a1a50d516",
+      "qa": "passed",
+      "asset": "orrwar1.jpg"
+    }
+  ]
+}

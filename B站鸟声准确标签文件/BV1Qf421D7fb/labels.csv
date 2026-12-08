@@ -1,0 +1,6 @@
+﻿index,video_label,audio_start,audio_end,duration,audio_file,label_basis,quality_note,taxonomy_status
+1,黄鹡鸰,0.200,9.833,9.633,audio_segments/001_黄鹡鸰.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+2,苍头燕雀,10.233,25.200,14.967,audio_segments/002_苍头燕雀.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+3,蓝点颏,25.600,35.967,10.367,audio_segments/003_蓝点颏.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+4,家燕,36.367,43.633,7.266,audio_segments/004_家燕.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+5,棕啸鹟,44.033,56.805,12.772,audio_segments/005_棕啸鹟.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified

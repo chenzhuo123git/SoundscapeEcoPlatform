@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "atlas_generated_at": "2026-05-26T12:40:01+0800",
+  "atlas_count": 1840,
+  "atlas_etag": "W/\"0e1ff8c54b62bd97157e12e8d825ad91\"",
+  "atlas_last_modified": "Tue, 26 May 2026 04:40:01 GMT",
+  "thumbnail_format": "jpeg",
+  "thumbnail_max_pixels": 240,
+  "thumbnail_quality": 76,
+  "thumbnail_available": 1837,
+  "thumbnail_missing_source": [
+    "asirof6",
+    "blafio2",
+    "sttbar6"
+  ],
+  "thumbnail_failed": [],
+  "thumbnail_total_bytes": 12948444,
+  "status_counts": {
+    "downloaded": 1837,
+    "missing_source": 3
+  }
+}

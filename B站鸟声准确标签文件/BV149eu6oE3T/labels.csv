@@ -1,0 +1,21 @@
+﻿index,video_label,audio_start,audio_end,duration,audio_file,label_basis,quality_note,taxonomy_status
+1,布谷鸟,4.350,9.550,5.200,audio_segments/001_布谷鸟.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+2,四声杜鹃,11.983,14.850,2.867,audio_segments/002_四声杜鹃.flac,numbered title card followed by bird shot,shorter_than_3_seconds,video label transcribed; bird sound and species not independently verified
+3,珠颈斑鸠,17.283,20.550,3.267,audio_segments/003_珠颈斑鸠.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+4,中华鹧鸪,23.017,27.183,4.166,audio_segments/004_中华鹧鸪.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+5,灰胸竹鸡,29.483,32.050,2.567,audio_segments/005_灰胸竹鸡.flac,numbered title card followed by bird shot,shorter_than_3_seconds,video label transcribed; bird sound and species not independently verified
+6,画眉鸟,34.250,38.750,4.500,audio_segments/006_画眉鸟.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+7,乌鸫鸟,40.917,46.517,5.600,audio_segments/007_乌鸫鸟.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+8,黄鹂鸟,48.650,51.750,3.100,audio_segments/008_黄鹂鸟.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+9,夜莺,53.884,60.217,6.333,audio_segments/009_夜莺.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+10,鹰鹃,62.350,64.917,2.567,audio_segments/010_鹰鹃.flac,numbered title card followed by bird shot,shorter_than_3_seconds,video label transcribed; bird sound and species not independently verified
+11,金丝雀,67.284,71.884,4.600,audio_segments/011_金丝雀.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+12,黑尾蜡嘴雀,74.550,77.550,3.000,audio_segments/012_黑尾蜡嘴雀.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+13,黑眉苇莺,80.117,84.450,4.333,audio_segments/013_黑眉苇莺.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+14,知更鸟,86.784,90.584,3.800,audio_segments/014_知更鸟.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+15,强脚树莺,93.184,96.917,3.733,audio_segments/015_强脚树莺.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+16,冬鹪鹩,99.317,104.084,4.767,audio_segments/016_冬鹪鹩.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+17,黑眉拟啄木鸟,106.717,109.417,2.700,audio_segments/017_黑眉拟啄木鸟.flac,numbered title card followed by bird shot,shorter_than_3_seconds,video label transcribed; bird sound and species not independently verified
+18,大山雀,111.850,114.550,2.700,audio_segments/018_大山雀.flac,numbered title card followed by bird shot,shorter_than_3_seconds,video label transcribed; bird sound and species not independently verified
+19,红喉歌鸲,117.150,121.417,4.267,audio_segments/019_红喉歌鸲.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified
+20,北红尾鸲,123.917,127.067,3.150,audio_segments/020_北红尾鸲.flac,numbered title card followed by bird shot,,video label transcribed; bird sound and species not independently verified

@@ -1,0 +1,127 @@
+{
+  "source": "https://www.bilibili.com/video/BV1bq4y1675g/",
+  "method": "manual overlay transcription; per-frame scene boundaries visually checked at 4 fps",
+  "edge_margin_seconds": 0.25,
+  "segments": [
+    {
+      "index": 1,
+      "video_overlay_label": "珠颈斑鸠",
+      "detected_shot_start": "0.0000",
+      "detected_shot_end": "19.7198",
+      "audio_start": "0.0800",
+      "audio_end": "19.4698",
+      "duration": "19.3898",
+      "audio_file": "audio_segments/01_珠颈斑鸠.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    },
+    {
+      "index": 2,
+      "video_overlay_label": "噪鹃",
+      "detected_shot_start": "19.7198",
+      "detected_shot_end": "40.4405",
+      "audio_start": "19.9698",
+      "audio_end": "40.1905",
+      "duration": "20.2207",
+      "audio_file": "audio_segments/02_噪鹃.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    },
+    {
+      "index": 3,
+      "video_overlay_label": "绣眼鸟",
+      "detected_shot_start": "40.4405",
+      "detected_shot_end": "84.1174",
+      "audio_start": "40.6905",
+      "audio_end": "83.8674",
+      "duration": "43.1769",
+      "audio_file": "audio_segments/03_绣眼鸟.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    },
+    {
+      "index": 4,
+      "video_overlay_label": "白头鹎",
+      "detected_shot_start": "84.1174",
+      "detected_shot_end": "101.0340",
+      "audio_start": "84.3674",
+      "audio_end": "100.7840",
+      "duration": "16.4166",
+      "audio_file": "audio_segments/04_白头鹎.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    },
+    {
+      "index": 5,
+      "video_overlay_label": "红耳鹎",
+      "detected_shot_start": "101.0340",
+      "detected_shot_end": "117.4840",
+      "audio_start": "101.2840",
+      "audio_end": "117.2340",
+      "duration": "15.9500",
+      "audio_file": "audio_segments/05_红耳鹎.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    },
+    {
+      "index": 6,
+      "video_overlay_label": "白鹡鸰",
+      "detected_shot_start": "117.4840",
+      "detected_shot_end": "135.4350",
+      "audio_start": "117.7340",
+      "audio_end": "135.1850",
+      "duration": "17.4510",
+      "audio_file": "audio_segments/06_白鹡鸰.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    },
+    {
+      "index": 7,
+      "video_overlay_label": "黄腹山鹪莺",
+      "detected_shot_start": "135.4350",
+      "detected_shot_end": "147.1470",
+      "audio_start": "135.6850",
+      "audio_end": "146.8970",
+      "duration": "11.2120",
+      "audio_file": "audio_segments/07_黄腹山鹪莺.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    },
+    {
+      "index": 8,
+      "video_overlay_label": "缝叶莺",
+      "detected_shot_start": "147.1470",
+      "detected_shot_end": "166.0660",
+      "audio_start": "147.3970",
+      "audio_end": "165.8160",
+      "duration": "18.4190",
+      "audio_file": "audio_segments/08_缝叶莺.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    },
+    {
+      "index": 9,
+      "video_overlay_label": "四喜鸟",
+      "detected_shot_start": "166.0660",
+      "detected_shot_end": "172.3060",
+      "audio_start": "166.3160",
+      "audio_end": "172.0560",
+      "duration": "5.7400",
+      "audio_file": "audio_segments/09_四喜鸟.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    },
+    {
+      "index": 10,
+      "video_overlay_label": "画眉鸟",
+      "detected_shot_start": "172.3060",
+      "detected_shot_end": "184.1920",
+      "audio_start": "172.5560",
+      "audio_end": "184.1120",
+      "duration": "11.5560",
+      "audio_file": "audio_segments/10_画眉鸟.flac",
+      "label_basis": "numbered on-screen label paired with this audio shot",
+      "taxonomy_status": "video label transcribed; scientific-name mapping not yet independently verified"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+﻿index,video_label,audio_start,audio_end,duration,audio_file,label_basis,quality_note,taxonomy_status
+1,大苇莺,0.200,90.867,90.667,audio_segments/001_大苇莺.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+2,林柳莺,91.267,146.233,54.966,audio_segments/002_林柳莺.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
+3,新疆歌鸲,146.633,182.767,36.134,audio_segments/003_新疆歌鸲.flac,on-screen label; scene boundary reviewed,,video label transcribed; bird sound and species not independently verified
